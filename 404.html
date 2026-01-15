@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>404 — Page Not Found · Amna Tahir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,400&family=Instrument+Sans:wght@0,300;0,400;0,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #faf7f2;
+    --rose: #c4737a;
+    --rose-deep: #9e4f57;
+    --ink: #1a1510;
+    --warm-gray: #7a6f68;
+    --border: rgba(196,115,122,0.15);
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: var(--cream); color: var(--ink);
+    font-family: 'Instrument Sans', sans-serif;
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 2rem;
+  }
+  .code {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(6rem, 18vw, 12rem);
+    font-weight: 300; line-height: 1; color: var(--rose);
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem; font-weight: 600; margin: 1rem 0 0.5rem;
+  }
+  h1 em { font-style: italic; color: var(--rose); }
+  p { color: var(--warm-gray); max-width: 420px; margin: 0 auto 2.5rem; line-height: 1.8; }
+  a.home {
+    display: inline-flex; align-items: center; gap: .6rem;
+    padding: .9rem 2.2rem; background: var(--rose); color: #fff;
+    font-size: .78rem; letter-spacing: .12em; text-transform: uppercase;
+    text-decoration: none; font-weight: 500; transition: background .3s, transform .2s;
+  }
+  a.home:hover { background: var(--rose-deep); transform: translateY(-3px); }
+</style>
+</head>
+<body>
+  <main>
+    <div class="code">404</div>
+    <h1>Page <em>Not Found</em></h1>
+    <p>The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+    <a class="home" href="/">← Back to Home</a>
+  </main>
+</body>
+</html>
